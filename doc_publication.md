@@ -9,12 +9,13 @@ This documentation is generated with R using the Bookdown package.
 
 - [R](https://cran.r-project.org/)
 - [R Bookdown package](https://bookdown.org/yihui/bookdown/) with pandoc 2.x
+- [LaTeX](https://www.latex-project.org/) (or [Tinytex](https://yihui.org/tinytex/) for R users) to generate the pdf version.
+
+We choose R Bookdown, core members of the project use it and it allows
 
 ## Make changes
 
 The documentation is gathered in the [documentation folder of the application](https://github.com/gflowiz/arabesque/tree/master/documentation). Each `.Rmd` file is a section of the documentation.
-
-
 
 ### Preview changes
 
@@ -33,16 +34,37 @@ You will see the page rendered inside Rstudio:
 2. Link to the localhost to preview that you can copy/paste in a web browser
 
 ## Create local version
-You 
+
+You can generate the documentation several ways:
+- using Rstudio
+- using `make`
+- using `R`
+
+We recommand to use `make` instructions as it copies the rendered document at the right place.
+
 ### Using `Knit` in Rstudio
 
 You can render the new documentation using the `knit` button provided by Rstudio.
-This will generate the whole 
-
-
+This will generate the whole HTML documentation.
 
 ### Using `make`
+If you have a Linux command line with `make` installed, there is several commands you can use:
 
+```bash
+make html # rebuild only html files
+make pdf  # rebuild only the pdf file
+make epub # rebuild only the epub
+
+make compile # compile pdf, epub and html
+```
+
+### Using the R console
+
+```bash
+bookdown::render_book('index.Rmd') # generate the HTML
+bookdown::render_book('index.Rmd', output_format = 'bookdown::pdf_book') # generate the pdf
+bookdown::render_book('index.Rmd', output_format = 'bookdown::epub_book') # generate the epub
+```
 
 
 
