@@ -40,14 +40,15 @@ You can generate the documentation several ways:
 - using `make`
 - using `R`
 
-We recommand to use `make` instructions as it copies the rendered document at the right place.
+We recommend to use `make` instructions as it copies the rendered document at the right place.
 
-### Using `Knit` in Rstudio
+### Using `KnitR` in Rstudio
 
 You can render the new documentation using the `knit` button provided by Rstudio.
 This will generate the whole HTML documentation.
 
 ### Using `make`
+
 If you have a Linux command line with `make` installed, there is several commands you can use:
 
 ```bash
@@ -66,14 +67,12 @@ bookdown::render_book('index.Rmd', output_format = 'bookdown::pdf_book') # gener
 bookdown::render_book('index.Rmd', output_format = 'bookdown::epub_book') # generate the epub
 ```
 
-
-
 ## Publish
 
 Github pages publish the content of the [`docs/`](https://github.com/gflowiz/arabesque/tree/master/docs) folder at the root of the project.
 
-If you used Rstudio and KnitR to render the pages, you need to copy manually the content of `documentation/_book/` folder before committing your changes. It is not tracked by git.
+If you used Rstudio and KnitR to render the pages, you need to copy manually the content of `documentation/_book/` folder to the `docs/` folder before committing your changes.  `documentation/_book/` is not tracked by git.
 
-If you used `make`, this step is made automaticly.
+If you used `make`, this moving step is made automatically.
 
 Once the files into the `docs/` folder, you can commit and push to your `documentation` branch and make a pull request.
