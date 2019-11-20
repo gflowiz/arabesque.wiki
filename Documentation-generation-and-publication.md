@@ -11,7 +11,7 @@ This documentation is generated with R using the Bookdown package.
 - [R Bookdown package](https://bookdown.org/yihui/bookdown/) with pandoc 2.x
 - [LaTeX](https://www.latex-project.org/) (or [Tinytex](https://yihui.org/tinytex/) for R users) to generate the pdf version.
 
-We choose R Bookdown, core members of the project use it and it allows
+We choose R Bookdown, core members of the project use it and it allows us to produce a website, a pdf document and an epub with the same source.
 
 ## Make changes
 
