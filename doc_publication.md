@@ -17,14 +17,14 @@ The documentation is gathered in the [documentation folder of the application](h
 ## Create local version
 With Bookdown you can update your files locally. With the Bookdown and [Rstudio](https://rstudio.com/), there is a useful addin:
 
-![Rstudio bookdown addin](documentation/wiki/00_rstudio_bookdown_addin.png)
+![Rstudio bookdown addin](https://raw.githubusercontent.com/gflowiz/arabesque/master/documentation/wiki/00_rstudio_bookdown_addin.png)
 
 1. Click on the addin button;
 2. Click on `Preview book` in the Bookdown section
 
 You will see the page rendered inside Rstudio:
 
-![Live preview]()
+![Live preview](https://raw.githubusercontent.com/gflowiz/arabesque/master/documentation/wiki/01_rstudio_live_preview.png)
 
 1. Live preview
 2. Link to the localhost to preview that you can copy/paste in a web browser
