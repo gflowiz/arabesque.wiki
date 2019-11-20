@@ -17,7 +17,7 @@ The documentation is gathered in the [documentation folder of the application](h
 ## Create local version
 With Bookdown you can update your files locally. With the Bookdown and [Rstudio](https://rstudio.com/), there is a useful addin:
 
-![Rstudio bookdown addin]()
+![Rstudio bookdown addin](documentation/wiki/00_rstudio_bookdown_addin.png)
 
 1. Click on the addin button;
 2. Click on `Preview book` in the Bookdown section
