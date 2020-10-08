@@ -9,9 +9,9 @@
 
 **B :**
 
-**Balance / Solde :** <\br>
-– Difference between the weights of the incoming (or outgoing) links per node <\br>
-– Différence marginale entre les poids du total des liens entrants (ou sortants)) par sommet.<\br>
+**Balance / Solde :** <br/>
+– Difference between the weights of the incoming (or outgoing) links per node <br/>
+– Différence marginale entre les poids du total des liens entrants (ou sortants)) par sommet.<br/>
  
 **(Bilateral) balance / Volume bilatéral :**
 – difference between the weights of the links of a pair of nodes
