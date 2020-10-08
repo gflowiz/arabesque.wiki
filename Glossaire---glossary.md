@@ -18,12 +18,12 @@
 – Number of shortest paths passing through the nodes </br>
 – Mesure du nombre de plus court chemins passant un sommet
 
-**C :**
+# C
 
 **– Centroïd (barycenter):**
 Centroïde (barycentre) : centre géométrique d’une unité spatiale surfacique
 
-**D :**
+# D
 
 **Degree / degré :**
 
@@ -35,12 +35,12 @@ Centroïde (barycentre) : centre géométrique d’une unité spatiale surfaciqu
 – number of links ingoing / outgoing to the nodes - for oriented networks
 – nombre de liens entrants (ou sortants) d’un noeud – pour les réseaux orientés
 
-**I :**
+# I
 
 ID (idenfiant):
 ID : code identifiant d’une unité spatiale (nœud ou lien)
 
-**L :**
+# L
 
 **Layer /couche :**
 Couche : couche d’information géo numérique utile pour la représentation
@@ -58,7 +58,7 @@ Niveau : echelon territorial correspondant au niveau découpage géographique (e
 
 Liens : liens (XiYi, Xj,Xj) mettant en relation un couple de nœuds.
 
-**M :**
+# M
 
 **Margin / Marge :**
 
@@ -70,19 +70,19 @@ Liens : liens (XiYi, Xj,Xj) mettant en relation un couple de nœuds.
 – cross tab…
 – tableau croisé décrivant la mise en relation de sommets.
 
-**N :**
+# N
 
 Node :
 Nœuds (ou sommets) : points (X,Y) correspondant à un lieu d’origine et/ou de destination
 
-**P :**
+# P
 
 **Projection (cartographic) / projection (cartographique) :**
 
 – cartographic …
 – système permettant le passage de la sphère au plan …
 
-**S :**
+# S
 
 **Symbolization / Symbolisation :**
 – transformation of numerical values into graphic objects (point, linear or surface) possibly enriched by a graphic semiology
@@ -98,7 +98,7 @@ Skew symmetry :
 
 Asymétrie : rapport de la différence des liens entrants et sortants pondérés par le poids du sommet sur la somme des liens entrants et sortants pondérés par le poids du sommet
 
-**V :**
+# V
 
 **Volumn / Volume:**
 
@@ -107,7 +107,7 @@ Asymétrie : rapport de la différence des liens entrants et sortants pondérés
 – sum of the weights of the links of a pair of nodes.
 – somme marginale des poids des liens d’un couple de noeuds.
 
-**W :**
+# W 
 
 **Weight / Poids:**
 
