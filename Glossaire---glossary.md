@@ -14,105 +14,105 @@
 – difference between the weights of the links of a pair of nodes. <br/>
 – différence entre les poids des liens d’un couple de sommets.<br/>
 
-**Betweeness (centrality) / Centralité d’intermédiarité:**
-– Number of shortest paths passing through the nodes </br>
-– Mesure du nombre de plus court chemins passant un sommet
+**Betweeness (centrality) / Centralité d’intermédiarité:** <br/>
+– Number of shortest paths passing through the nodes <br/>
+– Mesure du nombre de plus court chemins passant un sommet <br/>
 
 # C
 
-**– Centroïd (barycenter):**
-Centroïde (barycentre) : centre géométrique d’une unité spatiale surfacique
+**– Centroïd (barycenter):** <br/>
+Centroïde (barycentre) : centre géométrique d’une unité spatiale surfacique <br/>
 
 # D
 
-**Degree / degré :**
+**Degree / degré :** <br/>
 
-– number of links pointant to the nodes
-– nombre de liens pointant vers le noeud
+– number of links towards the nodes <br/>
+– nombre de liens d'un noeud <br/>
 
-**(in/out) Degree / Degré (entrant/sortant) :**
+**(in/out) Degree / Degré (entrant/sortant) :** <br/>
 
-– number of links ingoing / outgoing to the nodes - for oriented networks
-– nombre de liens entrants (ou sortants) d’un noeud – pour les réseaux orientés
+– number of links ingoing / outgoing to the nodes - for oriented networks <br/>
+– nombre de liens entrants (ou sortants) d’un noeud – pour les réseaux orientés <br/>
 
 # I
 
-ID (idenfiant):
-ID : code identifiant d’une unité spatiale (nœud ou lien)
+ID (idenfiant): <br/>
+ID : code identifiant d’une entité spatiale ponctuelle (nœud) ou linéaire (lien) <br/>
 
 # L
 
-**Layer /couche :**
-Couche : couche d’information géo numérique utile pour la représentation
-(base) Layer :
+**Layer /couche :** <br/>
+Couche : couche d’information géo numérique utile pour la représentation <br/>
+(base) Layer : <br/>
 
-Couche de base : couche d’information géo numérique servant de support à la représentation
-(custom) Layer :
-Couche d’habillage : couche d’information géo numérique servant de contextualisation (ou d’habillage) de la représentation
+**Couche de base** : couche d’information géo numérique servant de support à la représentation <br/>
+(custom) Layer : <br/>
+Couche d’habillage : couche d’information géo numérique servant de contextualisation (ou d’habillage) de la représentation <br/>
 
 **Level :**
 
-Niveau : echelon territorial correspondant au niveau découpage géographique (ex. niveau mondial), ou échelle géographique d’observation
+Niveau : echelon territorial correspondant au niveau découpage géographique (ex. niveau mondial), ou échelle géographique d’observation <br/>
 
-**Link / Liens :**
+**Link / Liens :** <br/>
 
-Liens : liens (XiYi, Xj,Xj) mettant en relation un couple de nœuds.
+Liens : liens (XiYi, Xj,Xj) mettant en relation un couple de nœuds. <br/>
 
 # M
 
-**Margin / Marge :**
+**Margin / Marge :**<br/>
 
-– Sum (or difference) calculated by rows line (or column) of the cells of an origin-destination matrix.
-– Somme (ou différence) calculée en ligne (ou en colonne) des cases d’une matrice origine-destination.
+– Sum (or difference) calculated by rows line (or column) of the cells of an origin-destination matrix. <br/>
+– Somme (ou différence) calculée en ligne (ou en colonne) des cases d’une matrice origine-destination. <br/>
 
 **Matrix / Matrice :**
 
-– cross tab…
-– tableau croisé décrivant la mise en relation de sommets.
+– cross tab … OD <br/>
+– tableau croisé décrivant la mise en relation de sommets. <br/>
 
 # N
 
-Node :
-Nœuds (ou sommets) : points (X,Y) correspondant à un lieu d’origine et/ou de destination
+Node : <br/>
+Nœud (sommet ou arc) : points (X,Y) correspondant à un lieu d’origine et/ou de destination <br/>
 
 # P
 
-**Projection (cartographic) / projection (cartographique) :**
+**Projection (cartographic) / projection (cartographique) :** <br/>
 
-– cartographic …
-– système permettant le passage de la sphère au plan …
+– cartographic … <br/>
+– système permettant le passage de la sphère au plan … <br/>
 
 # S
 
-**Symbolization / Symbolisation :**
-– transformation of numerical values into graphic objects (point, linear or surface) possibly enriched by a graphic semiology
-– transformation de valeurs numériques en objets graphiques (ponctuels, linéaires ou surfaciques) éventuellement enrichis par une sémiologie graphique
+**Symbolization / Symbolisation :** <br/>
+– transformation of numerical values into graphic objects (point, linear or surface) possibly enriched by a graphic semiology <br/>
+– transformation de valeurs numériques en objets graphiques (ponctuels, linéaires ou surfaciques) éventuellement enrichis par une sémiologie graphique <br/>
 
 **Semiology / Semiologie (cartographique) :**
 
-Semiologie (cartographique):
+Semiologie (cartographique):<br/> 
 
-**Symmetry / symétrie**
+**Symmetry / symétrie**<br/>
 
-Skew symmetry :
+Skew symmetry :<br/>
 
-Asymétrie : rapport de la différence des liens entrants et sortants pondérés par le poids du sommet sur la somme des liens entrants et sortants pondérés par le poids du sommet
+Asymétrie : rapport de la différence des liens entrants et sortants pondérés par le poids du sommet sur la somme des liens entrants et sortants pondérés par le poids du sommet <br/>
 
 # V
 
-**Volumn / Volume:**
+**Volumn / Volume:** <br/>
 
-– Volume : somme marginale des poids des liens entrants et sortant d’un sommet.
-(Bilateral) volumn / Volume bilatéral :
-– sum of the weights of the links of a pair of nodes.
-– somme marginale des poids des liens d’un couple de noeuds.
+– Volume : somme marginale des poids des liens entrants et sortant d’un sommet. <br/>
+(Bilateral) volumn / Volume bilatéral : <br/>
+– sum of the weights of the links of a pair of nodes. <br/>
+– somme marginale des poids des liens d’un couple de nœuds. <br/>
 
 # W 
 
 **Weight / Poids:**
 
-– Poids : valeur numérique affectée à un nœud ou à un lien.
-Weighted (degrees) / Degrés pondéré :
+– Poids : valeur numérique affectée à un nœud ou à un lien. <br/>
+Weighted (degrees) / Degrés pondéré : <br/>
 
-– Incoming (or outgoing) number of links per node adjusted by their weight
-– Degrés d’incidence entrant (ou sortant) pondéré par le poids du sommet
+– Incoming (or outgoing) number of links per node adjusted by their weight <br/>
+– Degrés d’incidence entrant (ou sortant) pondéré par le poids du sommet <br/>
