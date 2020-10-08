@@ -1,21 +1,18 @@
-**A :**
+#A
 
-**Aggregation function / Fonction d’agrégation :** 
+**Aggregation function / Fonction d’agrégation :** <br/>
+– Attribute merge function (mean, minimum, maximum or median) of the links to be represented according to a variable, by default according to the sum function. <br/>
+– Fonction (moyenne, minimum, maximum ou médiane) de fusion attributaire des liens à représenter selon une variable, par défaut selon la fonction somme.<br/>
 
-– Attribute merge function (mean, minimum, maximum or median) of the links to be represented according to a variable, by default according to the sum function. 
-
-– Fonction (moyenne, minimum, maximum ou médiane) de fusion attributaire des liens à représenter selon une variable, par défaut selon la fonction somme.
-
-
-**B :**
+#B
 
 **Balance / Solde :** <br/>
 – Difference between the weights of the incoming (or outgoing) links per node <br/>
 – Différence marginale entre les poids du total des liens entrants (ou sortants)) par sommet.<br/>
  
-**(Bilateral) balance / Volume bilatéral :**
-– difference between the weights of the links of a pair of nodes
-– différence entre les poids des liens d’un couple de sommets.
+**(Bilateral) balance / Volume bilatéral :**<br/>
+– difference between the weights of the links of a pair of nodes. <br/>
+– différence entre les poids des liens d’un couple de sommets.<br/>
 
 **Betweeness (centrality) / Centralité d’intermédiarité:**
 – Number of shortest paths passing through the nodes </br>
