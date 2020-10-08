@@ -1,10 +1,10 @@
-#A
+# A
 
 **Aggregation function / Fonction d’agrégation :** <br/>
 – Attribute merge function (mean, minimum, maximum or median) of the links to be represented according to a variable, by default according to the sum function. <br/>
 – Fonction (moyenne, minimum, maximum ou médiane) de fusion attributaire des liens à représenter selon une variable, par défaut selon la fonction somme.<br/>
 
-#B
+# B
 
 **Balance / Solde :** <br/>
 – Difference between the weights of the incoming (or outgoing) links per node <br/>
